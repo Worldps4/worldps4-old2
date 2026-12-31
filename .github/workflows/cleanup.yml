@@ -2,31 +2,26 @@ name: Cleanup remaining Hazzaz references
 on: workflow_dispatch
 permissions:
   contents: write
-  jobs:
-    cleanup:
-        runs-on: ubuntu-latest
-            steps:
-              - uses: actions/checkout@v4
-                      - name: Replace all remaining Hazzaz references
-                        run: |
-                          find . -type f \( -name "*.html" -o -name "*.css" \) ! -path './.github/*' | while read f; do
-                                      sed -i 's/HAZZAZ STORE/WORLD PLAYSTATION/g' "$f"
-                                      sed -i 's/HAZZAZ/WORLDPS/g' "$f"
-                                      sed -i 's/Hazzaz Network/World PlayStation Network/g' "$f"
-                                      sed -i 's/Hazzaz Internal/World PlayStation Internal/g' "$f"
-                                      sed -i 's/Hazzaz Identity/World PlayStation Identity/g' "$f"
-                                      sed -i 's/Hazzaz/World PlayStation/g' "$f"
-                                      sed -i 's/hazzaz/worldps4/g' "$f"
-                                    done
-                                - name: Fix page title
-                                  run: |
-                                    find . -type f -name "*.html" ! -path './.github/*' | while read f; do
-                                      sed -i 's/روابط World PlayStation/روابط World PlayStation/g' "$f"
-                                    done
-                                - name: Commit changes
-                                  run: |
-                                    git config user.name "github-actions[bot]"
-                                    git config user.email "github-actions[bot]@users.noreply.github.com"
-                                    git add -A
-                                    git diff --cached --quiet && echo "No changes" || git commit -m "Fix remaining Hazzaz references to World PlayStation"
-                                    git push
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replace all remaining Hazzaz references
+        run: |
+          find . -type f \( -name "*.html" -o -name "*.css" \) ! -path './.github/*' | while read f; do
+            sed -i 's/HAZZAZ STORE/WORLD PLAYSTATION/g' "$f"
+            sed -i 's/HAZZAZ/WORLDPS/g' "$f"
+            sed -i 's/Hazzaz Network/World PlayStation Network/g' "$f"
+            sed -i 's/Hazzaz Internal/World PlayStation Internal/g' "$f"
+            sed -i 's/Hazzaz Identity/World PlayStation Identity/g' "$f"
+            sed -i 's/Hazzaz/World PlayStation/g' "$f"
+            sed -i 's/hazzaz/worldps4/g' "$f"
+          done
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && echo "No changes" || git commit -m "Fix remaining Hazzaz references to World PlayStation"
+          git push
