@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Hazzaz Store • PS4 14.05 Internal Host</title>
+<title>World PlayStation • PS4 14.05 Internal Host</title>
 <style>
 /* ===== UI: base & layout (options rail width: 23rem; keep .wrap padding-right, .ver-pill right and #footer right in sync) ===== */
 *{margin:0;padding:0;-webkit-box-sizing:border-box;box-sizing:border-box}
@@ -273,46 +273,46 @@ body.fail #dbgStage,body.done .st-note{display:none!important}
 </style>
 
 <style id="hazzaz-1405-theme">
-:root{--hz-red:#ef233c;--hz-dark:#08090c;--hz-panel:#0d0f14;--hz-muted:#a9adb8}
+:root{--hz-red:#0070D1;--hz-dark:#08090c;--hz-panel:#0d0f14;--hz-muted:#a9adb8}
 html,body{background:var(--hz-dark)!important;color:#f5f7fa!important}
 body{font-family:Arial,Tahoma,sans-serif!important;direction:rtl}
 .wrap{position:relative;min-height:100vh!important;padding:18px 24px 38px!important;background:linear-gradient(135deg,#08090c 0%,#11131a 52%,#18070c 100%)!important;overflow:hidden}
-.wrap:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 18% 22%,rgba(239,35,60,.22),transparent 28%),radial-gradient(circle at 82% 78%,rgba(239,35,60,.14),transparent 30%),repeating-linear-gradient(120deg,rgba(255,255,255,.02) 0 1px,transparent 1px 34px);pointer-events:none}
+.wrap:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 18% 22%,rgba(0,112,209,.22),transparent 28%),radial-gradient(circle at 82% 78%,rgba(0,112,209,.14),transparent 30%),repeating-linear-gradient(120deg,rgba(255,255,255,.02) 0 1px,transparent 1px 34px);pointer-events:none}
 .hz1405-top{direction:ltr;display:flex;align-items:center;justify-content:space-between;gap:16px;width:min(1120px,100%);margin:0 auto 18px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.1)}
 .hz1405-brand{display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none}
-.hz1405-brand img{width:48px;height:48px;object-fit:cover;border-radius:50%;padding:2px;border:1px solid rgba(239,35,60,.8);box-shadow:0 0 0 5px rgba(239,35,60,.08)}
+.hz1405-brand img{width:48px;height:48px;object-fit:cover;border-radius:50%;padding:2px;border:1px solid rgba(0,112,209,.8);box-shadow:0 0 0 5px rgba(0,112,209,.08)}
 .hz1405-brand b{color:var(--hz-red);font-size:1.08rem;letter-spacing:.13em}
 .hz1405-brand span{display:block;font-size:.96rem;font-weight:900;letter-spacing:.08em}
 .hz1405-brand small{display:block;margin-top:4px;color:#a9adb8;font-size:.62rem;letter-spacing:.12em}
-.hz1405-badge{padding:8px 12px;border:1px solid rgba(239,35,60,.5);border-radius:999px;color:#ffd8dd;background:rgba(239,35,60,.1);font-size:.72rem;font-weight:900;letter-spacing:.06em}
-.ver-pill{position:static!important;display:block;width:max-content;margin:0 auto 16px;padding:7px 13px!important;border:1px solid rgba(239,35,60,.55)!important;border-radius:999px!important;color:#ffd8dd!important;background:rgba(239,35,60,.11)!important;font-size:.78rem!important}
+.hz1405-badge{padding:8px 12px;border:1px solid rgba(0,112,209,.5);border-radius:999px;color:#ffd8dd;background:rgba(0,112,209,.1);font-size:.72rem;font-weight:900;letter-spacing:.06em}
+.ver-pill{position:static!important;display:block;width:max-content;margin:0 auto 16px;padding:7px 13px!important;border:1px solid rgba(0,112,209,.55)!important;border-radius:999px!important;color:#ffd8dd!important;background:rgba(0,112,209,.11)!important;font-size:.78rem!important}
 .main{width:min(920px,100%);margin:0 auto}
 .card,#homeCard,#homeInfo,#loader .postjb-card,#loaderInfo{background:rgba(13,15,20,.88)!important;border:1px solid rgba(255,255,255,.11)!important;border-radius:22px!important;box-shadow:0 24px 70px rgba(0,0,0,.38)!important;color:#f5f7fa!important}
 #homeCard{max-width:920px!important}
 .home-title{color:#fff!important;font-size:clamp(2rem,5vw,3.7rem)!important;letter-spacing:.01em}
 .home-title .wk{color:var(--hz-red)!important;-webkit-text-fill-color:var(--hz-red)!important}
 .home-div i{background:var(--hz-red)!important}
-#b,#run{background:linear-gradient(100deg,#b9162a,#ef233c)!important;color:#fff!important;border-radius:12px!important;box-shadow:0 15px 36px rgba(239,35,60,.25)!important}
+#b,#run{background:linear-gradient(100deg,#b9162a,#0070D1)!important;color:#fff!important;border-radius:12px!important;box-shadow:0 15px 36px rgba(0,112,209,.25)!important}
 #b:focus,#run:focus{outline:2px solid #fff!important;outline-offset:3px}
 #sub,.hint{color:#a9adb8!important}
 .label{color:#f5aab3!important}
-.hi-chip{background:rgba(239,35,60,.08)!important;border-color:rgba(239,35,60,.45)!important}
+.hi-chip{background:rgba(0,112,209,.08)!important;border-color:rgba(0,112,209,.45)!important}
 .hi-chip .k{color:#f5aab3!important}
 .hi-chip b{color:#fff!important}
 .settings{position:relative!important;top:auto!important;right:auto!important;bottom:auto!important;width:min(920px,100%)!important;margin:18px auto 0!important;padding:18px!important;background:rgba(13,15,20,.88)!important;border:1px solid rgba(255,255,255,.11)!important;border-radius:22px!important}
 .settings .label.slim{color:#f5aab3!important}
-.settings .opt{background:rgba(239,35,60,.08)!important;border-color:rgba(239,35,60,.55)!important;color:#ffd8dd!important}
+.settings .opt{background:rgba(0,112,209,.08)!important;border-color:rgba(0,112,209,.55)!important;color:#ffd8dd!important}
 .settings .hint{color:#a9adb8!important}
 #footer{position:static!important;width:min(920px,100%);margin:18px auto 0!important;color:#747b89!important;font-size:.75rem!important}
-#footer a{color:#ff8c99!important}
+#footer a{color:#64b5f6!important}
 @media(max-width:700px){.wrap{padding:12px 14px 28px!important}.hz1405-top{align-items:flex-start}.hz1405-badge{font-size:.62rem;padding:6px 8px}.hz1405-brand img{width:42px;height:42px}.hz1405-brand span{font-size:.78rem}.hz1405-brand small{font-size:.5rem}.home-title{font-size:2rem!important}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<header class="hz1405-top" aria-label="Hazzaz Store 14.05">
-  <a class="hz1405-brand" href="../" aria-label="العودة إلى Hazzaz Store">
-    <img src="../hazzaz-logo-red.jpg" alt="شعار Hazzaz Store">
+<header class="hz1405-top" aria-label="World PlayStation 14.05">
+  <a class="hz1405-brand" href="../" aria-label="العودة إلى World PlayStation">
+    <img src="../worldps-logo-red.jpg" alt="شعار World PlayStation">
     <span><b>HAZZAZ</b> STORE<small>PS4 • 14.05 INTERNAL HOST</small></span>
   </a>
   <span class="hz1405-badge">14.05 • GOLDHEN v2.4b19.3</span>
@@ -411,7 +411,7 @@ body{font-family:Arial,Tahoma,sans-serif!important;direction:rtl}
     <p class="hint" id="historyEmpty">No runs yet</p>
   </section>
 
-  <footer id="footer"><b>Hazzaz Store • PS4 14.05 Internal Host • Engine by <a href="https://github.com/X-F1REBALL-X" target="_blank" rel="noopener">X-F1REBALL-X</a></b></footer>
+  <footer id="footer"><b>World PlayStation • PS4 14.05 Internal Host • Engine by <a href="https://github.com/X-F1REBALL-X" target="_blank" rel="noopener">X-F1REBALL-X</a></b></footer>
 </div>
 
 <div id="msg"></div>

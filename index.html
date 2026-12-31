@@ -6,9 +6,9 @@
   <meta name="theme-color" content="#08090c">
   <meta name="site-version" content="hazzaz-multifw-v13-1405-internal">
   <meta name="source-revision" content="gamerhack/g2all-2026-10-06 + well0nez/afterglow-web@acf25a8 + ArabPixel/WebKitty@8c8ee71 + azmoe/1404hen-fix@7814c4c">
-  <title>Hazzaz Store | PS4 Host + 14.05 داخلي وروابط Hazzaz</title>
-  <meta name="description" content="واجهة Hazzaz Store لتشغيل GoldHEN على إصدارات PS4 المدعومة حتى 14.04، مع مسار داخلي لإصدار 14.05 وروابط وتصميمات Hazzaz بالأسود والأحمر.">
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%2308090c'/%3E%3Cpath d='M16 14v36M48 14v36M16 32h32' stroke='%23ef233c' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E">
+  <title>World PlayStation | PS4 Host + 14.05 داخلي وروابط Hazzaz</title>
+  <meta name="description" content="واجهة World PlayStation لتشغيل GoldHEN على إصدارات PS4 المدعومة حتى 14.04، مع مسار داخلي لإصدار 14.05 وروابط وتصميمات Hazzaz بالأسود والأحمر.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%2308090c'/%3E%3Cpath d='M16 14v36M48 14v36M16 32h32' stroke='%230070D1' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E">
   <style>
     * { box-sizing: border-box; }
     [hidden] { display:none!important; }
@@ -16,46 +16,46 @@
     body { color: #f5f7fa; background: #08090c; }
     button, a { font: inherit; }
     .shell { min-height: 100vh; min-height: 100svh; position: relative; overflow: hidden; display: flex; flex-direction: column; isolation: isolate; background: linear-gradient(135deg,#08090c 0%,#0d0f14 48%,#090a0e 100%); }
-    .shell:before { content:""; position:absolute; inset:0; z-index:-2; background: radial-gradient(circle at 18% 28%,rgba(239,35,60,.21),transparent 26%), radial-gradient(circle at 82% 74%,rgba(239,35,60,.14),transparent 29%), repeating-linear-gradient(120deg,rgba(255,255,255,.023) 0 1px,transparent 1px 34px); }
-    .shell:after { content:""; position:absolute; z-index:-1; width:620px; height:620px; left:50%; top:54%; transform:translate(-50%,-50%); border:1px solid rgba(239,35,60,.10); border-radius:50%; box-shadow:0 0 0 70px rgba(239,35,60,.025),0 0 0 140px rgba(239,35,60,.018),0 0 120px rgba(239,35,60,.10); pointer-events:none; }
+    .shell:before { content:""; position:absolute; inset:0; z-index:-2; background: radial-gradient(circle at 18% 28%,rgba(0,112,209,.21),transparent 26%), radial-gradient(circle at 82% 74%,rgba(0,112,209,.14),transparent 29%), repeating-linear-gradient(120deg,rgba(255,255,255,.023) 0 1px,transparent 1px 34px); }
+    .shell:after { content:""; position:absolute; z-index:-1; width:620px; height:620px; left:50%; top:54%; transform:translate(-50%,-50%); border:1px solid rgba(0,112,209,.10); border-radius:50%; box-shadow:0 0 0 70px rgba(0,112,209,.025),0 0 0 140px rgba(0,112,209,.018),0 0 120px rgba(0,112,209,.10); pointer-events:none; }
     header { direction:ltr; display:flex; align-items:center; justify-content:space-between; gap:20px; padding:21px 42px; border-bottom:1px solid rgba(255,255,255,.09); background:rgba(8,9,12,.72); }
     .brand { display:flex; align-items:center; gap:13px; color:#fff; text-decoration:none; }
-    .brand-logo { display:block; width:52px; height:52px; padding:2px; border:1px solid rgba(239,35,60,.82); border-radius:50%; object-fit:cover; background:#08090c; box-shadow:0 0 0 5px rgba(239,35,60,.08),0 0 30px rgba(239,35,60,.27); }
+    .brand-logo { display:block; width:52px; height:52px; padding:2px; border:1px solid rgba(0,112,209,.82); border-radius:50%; object-fit:cover; background:#08090c; box-shadow:0 0 0 5px rgba(0,112,209,.08),0 0 30px rgba(0,112,209,.27); }
     .brand-copy { display:flex; flex-direction:column; line-height:1; }
     .brand-copy strong { font-size:19px; letter-spacing:2.1px; }
-    .brand-copy strong span { color:#ef233c; }
+    .brand-copy strong span { color:#0070D1; }
     .brand-copy small { margin-top:7px; color:rgba(255,255,255,.48); font-size:9px; letter-spacing:4px; }
     .top-meta { display:flex; align-items:center; gap:10px; }
-    .live-dot { display:inline-block; width:7px; height:7px; border-radius:50%; background:#ef233c; box-shadow:0 0 0 5px rgba(239,35,60,.11),0 0 18px #ef233c; }
+    .live-dot { display:inline-block; width:7px; height:7px; border-radius:50%; background:#0070D1; box-shadow:0 0 0 5px rgba(0,112,209,.11),0 0 18px #0070D1; }
     .version-chip { direction:ltr; padding:9px 14px; border:1px solid rgba(255,255,255,.12); border-radius:8px; color:#fff; background:rgba(255,255,255,.04); font-size:11px; font-weight:900; letter-spacing:1px; }
     main { flex:1; display:grid; place-items:center; padding:36px 24px; }
     .ambient-copy { direction:ltr; position:absolute; z-index:-1; right:-2vw; bottom:4vh; left:-2vw; transform:rotate(-4deg); color:rgba(255,255,255,.025); text-align:center; white-space:nowrap; pointer-events:none; user-select:none; }
     .ambient-copy strong { display:block; font-size:clamp(78px,13vw,190px); line-height:.72; letter-spacing:-7px; }
-    .ambient-copy span { display:block; margin-top:18px; color:rgba(239,35,60,.055); font-size:clamp(26px,5vw,72px); font-weight:950; letter-spacing:6px; }
+    .ambient-copy span { display:block; margin-top:18px; color:rgba(0,112,209,.055); font-size:clamp(26px,5vw,72px); font-weight:950; letter-spacing:6px; }
     .console { width:min(1260px,100%); display:grid; grid-template-columns:minmax(0,1.55fr) minmax(330px,.65fr); border:1px solid rgba(255,255,255,.12); border-radius:28px; overflow:hidden; background:rgba(13,15,20,.86); box-shadow:0 34px 100px rgba(0,0,0,.52); }
     .showcase { display:grid; place-items:center; min-width:0; padding:10px; border-left:1px solid rgba(255,255,255,.09); background:#050608; }
     .showcase img { display:block; width:100%; height:auto; border-radius:18px; object-fit:contain; }
-    .module { position:relative; display:flex; flex-direction:column; justify-content:center; padding:40px 34px; background:linear-gradient(160deg,rgba(239,35,60,.07),transparent 42%); }
+    .module { position:relative; display:flex; flex-direction:column; justify-content:center; padding:40px 34px; background:linear-gradient(160deg,rgba(0,112,209,.07),transparent 42%); }
     .module-label { direction:ltr; display:flex; align-items:center; justify-content:space-between; margin-bottom:13px; color:rgba(255,255,255,.47); font-size:10px; font-weight:900; letter-spacing:2px; }
-    .module-label b { color:#ef233c; }
+    .module-label b { color:#0070D1; }
     .firmwares { direction:ltr; display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin-bottom:13px; }
     .firmwares span { padding:8px 4px; border:1px solid rgba(255,255,255,.09); border-radius:7px; color:#dfe2e8; background:rgba(0,0,0,.22); text-align:center; font-size:11px; font-weight:900; }
-    .firmwares .new-fw { grid-column:1/-1; color:#fff; border-color:rgba(239,35,60,.45); background:rgba(239,35,60,.12); }
-    .status-card { padding:17px 16px; border:1px solid rgba(239,35,60,.24); border-radius:13px; background:rgba(0,0,0,.29); box-shadow:inset 3px 0 #ef233c; }
+    .firmwares .new-fw { grid-column:1/-1; color:#fff; border-color:rgba(0,112,209,.45); background:rgba(0,112,209,.12); }
+    .status-card { padding:17px 16px; border:1px solid rgba(0,112,209,.24); border-radius:13px; background:rgba(0,0,0,.29); box-shadow:inset 3px 0 #0070D1; }
     #msgs { min-height:24px; color:#fff; font-size:16px; font-weight:950; }
     #det { direction:ltr; margin-top:6px; color:rgba(255,255,255,.48); font-size:10px; letter-spacing:.45px; }
     #det b { color:#fff; }
     #cache { min-height:17px; margin-top:7px; color:rgba(255,255,255,.44); font-size:10px; font-weight:700; }
     #cache.cacheok { color:#8ce99a; }
     #state,#out { display:none; }
-    .ok { color:#8ce99a!important; }.bad{color:#ff6b7a!important}.warn{color:#ffd166!important}
-    .run { direction:ltr; width:100%; display:flex; align-items:center; justify-content:space-between; gap:14px; margin-top:14px; padding:17px 18px; border:0; border-radius:11px; color:#fff; background:linear-gradient(100deg,#b9162a,#ef233c); font-size:17px; font-weight:950; letter-spacing:.6px; cursor:pointer; box-shadow:0 16px 38px rgba(239,35,60,.22); transition:transform .18s ease,filter .18s ease,opacity .18s ease; }
+    .ok { color:#8ce99a!important; }.bad{color:#4dabf7!important}.warn{color:#ffd166!important}
+    .run { direction:ltr; width:100%; display:flex; align-items:center; justify-content:space-between; gap:14px; margin-top:14px; padding:17px 18px; border:0; border-radius:11px; color:#fff; background:linear-gradient(100deg,#b9162a,#0070D1); font-size:17px; font-weight:950; letter-spacing:.6px; cursor:pointer; box-shadow:0 16px 38px rgba(0,112,209,.22); transition:transform .18s ease,filter .18s ease,opacity .18s ease; }
     .run:hover,.run:focus { transform:translateY(-2px); filter:brightness(1.1); outline:2px solid rgba(255,255,255,.72); outline-offset:3px; }
     .run:disabled { opacity:.44; cursor:wait; transform:none; filter:grayscale(.35); box-shadow:none; }
-    .run-icon { display:grid; place-items:center; width:29px; height:29px; border-radius:7px; color:#ef233c; background:#fff; font-size:13px; }
+    .run-icon { display:grid; place-items:center; width:29px; height:29px; border-radius:7px; color:#0070D1; background:#fff; font-size:13px; }
     .hint { margin:12px 0 0; color:rgba(255,255,255,.42); font-size:10px; line-height:1.65; text-align:center; }
     .contact { direction:ltr; display:flex; align-items:center; justify-content:center; gap:9px; margin-top:15px; color:#fff; font-size:14px; font-weight:950; letter-spacing:1.2px; text-decoration:none; }
-    .contact:before { content:"CALL"; padding:4px 6px; border-radius:4px; color:#ef233c; background:#fff; font-size:8px; letter-spacing:1px; }
+    .contact:before { content:"CALL"; padding:4px 6px; border-radius:4px; color:#0070D1; background:#fff; font-size:8px; letter-spacing:1px; }
     footer { direction:ltr; padding:16px 22px 20px; color:rgba(255,255,255,.35); text-align:center; font-size:9px; letter-spacing:1.8px; text-transform:uppercase; }
     @media(max-width:800px){ header{padding:17px 18px}.console{grid-template-columns:1fr;max-width:720px}.showcase{padding:7px;border-left:0;border-bottom:1px solid rgba(255,255,255,.09)}.showcase img{border-radius:14px}.module{padding:27px 24px 30px}.shell:after{width:480px;height:480px} }
     @media(max-width:480px){ .brand-copy small{display:none}.brand-copy strong{font-size:15px}.brand-logo{width:44px;height:44px}.version-chip{padding:7px 9px;font-size:9px}.console{border-radius:19px}.showcase{padding:4px}.showcase img{border-radius:13px}.module{padding:23px 18px 26px}.firmwares span{font-size:10px}.run{padding:15px 16px}.ambient-copy{display:none} }
@@ -77,43 +77,43 @@
   <style>
     .store-details-link {
       display: inline-flex; align-items: center; min-height: 2.75rem; padding: 0 .55rem;
-      color: #ff8c99; font: 600 .9375rem/1.5 Tahoma, Arial, sans-serif;
+      color: #64b5f6; font: 600 .9375rem/1.5 Tahoma, Arial, sans-serif;
       letter-spacing: normal; text-transform: none; text-decoration: underline; text-underline-offset: .2em;
     }
     .store-details-link:focus { outline: 2px solid currentColor; outline-offset: 2px; }
   </style>
 
   <style data-hazzaz-brand-links>
-    .hz-updates { margin: 28px 0 0; padding: 22px; border: 1px solid rgba(239,35,60,.22); border-radius: 22px; background: linear-gradient(145deg, rgba(19,10,14,.98), rgba(9,10,14,.98)); box-shadow: 0 16px 44px rgba(0,0,0,.24); }
+    .hz-updates { margin: 28px 0 0; padding: 22px; border: 1px solid rgba(0,112,209,.22); border-radius: 22px; background: linear-gradient(145deg, rgba(19,10,14,.98), rgba(9,10,14,.98)); box-shadow: 0 16px 44px rgba(0,0,0,.24); }
     .hz-section-head { display:flex; align-items:flex-end; justify-content:space-between; gap:18px; margin-bottom:16px; }
     .hz-section-head h2 { margin:4px 0 0; font-size:clamp(1.35rem,3vw,2rem); letter-spacing:-.03em; }
     .hz-section-head p { max-width:560px; margin:0; color:#a9adb8; line-height:1.7; font-size:.92rem; }
-    .hz-kicker { color:#ef233c; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; font-weight:800; }
+    .hz-kicker { color:#0070D1; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; font-weight:800; }
     .hz-link-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:11px; }
     .hz-link-card { display:flex; align-items:center; gap:13px; min-height:76px; padding:13px 14px; border:1px solid rgba(255,255,255,.09); border-radius:15px; color:#fff; text-decoration:none; background:rgba(255,255,255,.035); transition:transform .2s ease,border-color .2s ease,background .2s ease; }
-    .hz-link-card:hover,.hz-link-card:focus-visible { transform:translateY(-2px); border-color:rgba(239,35,60,.72); background:rgba(239,35,60,.10); outline:none; }
-    .hz-link-card--primary { border-color:rgba(239,35,60,.42); background:linear-gradient(120deg,rgba(239,35,60,.16),rgba(255,255,255,.035)); }
-    .hz-link-index { display:grid; place-items:center; width:35px; height:35px; flex:0 0 35px; border-radius:11px; color:#08090c; background:#ef233c; font-size:.72rem; font-weight:900; }
+    .hz-link-card:hover,.hz-link-card:focus-visible { transform:translateY(-2px); border-color:rgba(0,112,209,.72); background:rgba(0,112,209,.10); outline:none; }
+    .hz-link-card--primary { border-color:rgba(0,112,209,.42); background:linear-gradient(120deg,rgba(0,112,209,.16),rgba(255,255,255,.035)); }
+    .hz-link-index { display:grid; place-items:center; width:35px; height:35px; flex:0 0 35px; border-radius:11px; color:#08090c; background:#0070D1; font-size:.72rem; font-weight:900; }
     .hz-link-card strong { display:block; font-size:.97rem; }
     .hz-link-card small { display:block; margin-top:4px; color:#a9adb8; font-size:.76rem; line-height:1.35; }
-    .hz-link-pill { margin-inline-start:auto; white-space:nowrap; padding:5px 8px; border-radius:999px; color:#f8c8ce; background:rgba(239,35,60,.12); font-size:.66rem; font-weight:800; }
-    .hz-arrow { margin-inline-start:auto; color:#ef233c; font-size:1.1rem; }
+    .hz-link-pill { margin-inline-start:auto; white-space:nowrap; padding:5px 8px; border-radius:999px; color:#f8c8ce; background:rgba(0,112,209,.12); font-size:.66rem; font-weight:800; }
+    .hz-arrow { margin-inline-start:auto; color:#0070D1; font-size:1.1rem; }
     .hz-designs { background:linear-gradient(145deg,rgba(10,11,15,.98),rgba(24,7,12,.98)); }
     .hz-design-grid { display:grid; grid-template-columns:1.25fr .875fr .875fr; gap:11px; }
     .hz-design-card { position:relative; overflow:hidden; min-height:220px; padding:18px; border:1px solid rgba(255,255,255,.10); border-radius:18px; background:#11131a; }
-    .hz-design-card--hero { background:linear-gradient(145deg,rgba(239,35,60,.76),rgba(8,9,12,.95) 65%),url("./hazzaz-store-banner.jpg") center/cover; }
-    .hz-design-card--dark { background:radial-gradient(circle at 80% 15%,rgba(239,35,60,.24),transparent 34%),#090a0e; }
+    .hz-design-card--hero { background:linear-gradient(145deg,rgba(0,112,209,.76),rgba(8,9,12,.95) 65%),url("./worldps-store-banner.jpg") center/cover; }
+    .hz-design-card--dark { background:radial-gradient(circle at 80% 15%,rgba(0,112,209,.24),transparent 34%),#090a0e; }
     .hz-design-card--outline { background:linear-gradient(145deg,#11131a,#08090c); }
     .hz-design-top { display:flex; justify-content:space-between; color:#f5aab3; font-size:.68rem; font-weight:800; letter-spacing:.11em; }
     .hz-design-top span:last-child { color:#fff; opacity:.7; letter-spacing:0; }
     .hz-design-lockup { display:flex; align-items:center; gap:11px; margin-top:42px; }
-    .hz-mark { display:grid; place-items:center; width:53px; height:53px; border:2px solid #fff; border-radius:15px; color:#fff; font-size:2rem; font-weight:900; line-height:1; box-shadow:0 0 0 5px rgba(239,35,60,.32); }
+    .hz-mark { display:grid; place-items:center; width:53px; height:53px; border:2px solid #fff; border-radius:15px; color:#fff; font-size:2rem; font-weight:900; line-height:1; box-shadow:0 0 0 5px rgba(0,112,209,.32); }
     .hz-design-lockup strong { display:block; font-size:1.55rem; letter-spacing:.12em; }
     .hz-design-lockup small { display:block; margin-top:4px; color:#f7c7cc; font-size:.67rem; letter-spacing:.15em; }
     .hz-design-card p { position:absolute; inset-inline:18px; bottom:16px; margin:0; color:#c8cbd3; font-size:.78rem; line-height:1.55; }
-    .hz-design-card--dark .hz-mark { color:#ef233c; border-color:#ef233c; box-shadow:0 0 0 5px rgba(239,35,60,.13); }
-    .hz-design-card--dark .hz-design-lockup strong { color:#ef233c; }
-    .hz-design-card--outline .hz-mark { color:#fff; background:#ef233c; border-color:#ef233c; }
+    .hz-design-card--dark .hz-mark { color:#0070D1; border-color:#0070D1; box-shadow:0 0 0 5px rgba(0,112,209,.13); }
+    .hz-design-card--dark .hz-design-lockup strong { color:#0070D1; }
+    .hz-design-card--outline .hz-mark { color:#fff; background:#0070D1; border-color:#0070D1; }
     .hz-design-card--outline .hz-design-lockup { margin-top:34px; }
     .hz-design-card--outline:after { content:"PAYLOAD MANAGER"; position:absolute; inset-inline-end:-12px; bottom:17px; color:rgba(255,255,255,.08); font-size:1.2rem; font-weight:900; letter-spacing:.08em; transform:rotate(-16deg); }
     @media (max-width:780px) {
@@ -128,13 +128,13 @@
 <div class="shell">
   <div class="ambient-copy" aria-hidden="true"><strong>HAZZAZ STORE</strong><span>الثقة • الأمانة</span></div>
   <header>
-    <a class="brand" href="./" aria-label="Hazzaz Store home"><img class="brand-logo" src="./hazzaz-logo-red.jpg" alt="شعار Hazzaz Store"><span class="brand-copy"><strong><span>HAZZAZ</span> STORE</strong><small>الثقة • الأمانة</small></span></a>
+    <a class="brand" href="./" aria-label="World PlayStation home"><img class="brand-logo" src="./worldps-logo-red.jpg" alt="شعار World PlayStation"><span class="brand-copy"><strong><span>HAZZAZ</span> STORE</strong><small>الثقة • الأمانة</small></span></a>
     <div class="top-meta"><span class="live-dot" aria-hidden="true"></span><span class="version-chip">PS4 • 7.00–14.05</span></div>
   </header>
   <main>
-    <section class="console" aria-label="Hazzaz Store وتشغيل الإصدارات المدعومة">
+    <section class="console" aria-label="World PlayStation وتشغيل الإصدارات المدعومة">
       <div class="showcase">
-        <img src="./hazzaz-store-banner.jpg" alt="إعلان Hazzaz Store لصيانة وتعديل وتنزيل ألعاب أجهزة PlayStation">
+        <img src="./worldps-store-banner.jpg" alt="إعلان World PlayStation لصيانة وتعديل وتنزيل ألعاب أجهزة PlayStation">
       </div>
       <div class="module">
         <div class="module-label"><span>SUPPORTED FIRMWARE</span><b>AUTO</b></div>
@@ -143,7 +143,7 @@
         <div class="run" id="run" role="status"><span id="run-label">التشغيل التلقائي</span><span class="run-icon" aria-hidden="true">↻</span></div>
         <button class="run" id="retry" type="button" hidden>إعادة المحاولة</button>
         <p class="hint">سيُكتشف الإصدار تلقائيًا. في 14.04 اختر موديل جهازك ثم شغّل GoldHEN مرة واحدة؛ في 14.05 ستفتح صفحة Hazzaz الداخلية. أبقِ الإنترنت متصلًا في أول زيارة.</p>
-        <a class="contact" href="tel:+218917777697" aria-label="اتصل بمتجر Hazzaz Store على الرقم 0917777697"><bdi dir="ltr">0917777697</bdi></a>
+        <a class="contact" href="tel:+218917777697" aria-label="اتصل بمتجر World PlayStation على الرقم 0927777127"><bdi dir="ltr">0927777127</bdi></a>
       </div>
     </section>
 
@@ -153,8 +153,8 @@
         <p>مداخل مختارة ومباشرة لأحدث صفحات PS4. مسار 14.05 يعمل الآن من ملفات Hazzaz الداخلية، والروابط الأخرى بدائل أو مصادر تفتح في تبويب جديد.</p>
       </div>
       <div class="hz-link-grid">
-        <a class="hz-link-card hz-link-card--primary" href="./" aria-label="فتح Hazzaz Store">
-          <span class="hz-link-index">01</span><span><strong>Hazzaz Store</strong><small>الموقع الرئيسي ومسار التشغيل المتعدد</small></span><span class="hz-link-pill">MAIN</span>
+        <a class="hz-link-card hz-link-card--primary" href="./" aria-label="فتح World PlayStation">
+          <span class="hz-link-index">01</span><span><strong>World PlayStation</strong><small>الموقع الرئيسي ومسار التشغيل المتعدد</small></span><span class="hz-link-pill">MAIN</span>
         </a>
         <a class="hz-link-card hz-link-card--primary" data-hazzaz-1405-internal href="./1405/index.html" aria-label="فتح Hazzaz PS4 14.05 الداخلي">
           <span class="hz-link-index">02</span><span><strong>Hazzaz 14.05 Internal</strong><small>مسار 14.05 المدمج داخل ملفات Hazzaz</small></span><span class="hz-link-pill">INTERNAL</span>
@@ -200,7 +200,7 @@
       </div>
     </section>
   </main>
-  <footer>Hazzaz Store • الثقة والأمانة • Engine: GamerHack / PSFree / GoldHEN / Afterglow / WebKitty / 1404hen contributors
+  <footer>World PlayStation • الثقة والأمانة • Engine: GamerHack / PSFree / GoldHEN / Afterglow / WebKitty / 1404hen contributors
       <p class="system-release" dir="rtl">أضافت سوني إصلاحات أمنية في إصدار <bdi dir="ltr">PS4 14.04</bdi>. <a href="https://www.playstation.com/ar-ae/support/hardware/ps4/system-software-info/">ملاحظات الإصدار</a></p>
     
       <a class="store-details-link" href="/contact/" hreflang="ar" lang="ar" dir="rtl">بطاقة المتجر</a>

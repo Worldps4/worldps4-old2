@@ -81,7 +81,7 @@ body {
   width: 520px;
   max-width: 90vw;
   height: auto;
-  border: 1px solid rgba(239,35,60,.3);
+  border: 1px solid rgba(0,112,209,.3);
   border-radius: 16px;
 }
 
@@ -89,12 +89,12 @@ body {
   width: 300px;
 }
 
-.engine-name { color: #ef233c; }
+.engine-name { color: #0070D1; }
 .byline a { color: #c8ced8; text-decoration: none; }
 .byline { direction: ltr; right: 11px; line-height: 1.5; text-align: center; }
 .pick { text-align: right; }
-.pick input { accent-color: #ef233c; }
-.pick .btn { background: #c91d33; color: #fff; border-color: #ef233c; }
+.pick input { accent-color: #0070D1; }
+.pick .btn { background: #c91d33; color: #fff; border-color: #0070D1; }
 .pick .btn:disabled { opacity: .4; cursor: default; }
 .lede { line-height: 1.8; }
 
@@ -290,9 +290,9 @@ body.log #out {
 .notice {
   margin: 1em 0;
   padding: 0.7em 1em;
-  border: 2px solid #e66;
+  border: 2px solid #48f;
   background: #2a1414;
-  color: #f99;
+  color: #8cf;
   font: 700 20px/1.4 var(--sans);
 }
 
