@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#08090c">
-  <meta name="site-version" content="hazzaz-multifw-v13-1405-internal">
+  <meta name="site-version" content="worldps4-multifw-v13-1405-internal">
   <meta name="source-revision" content="gamerhack/g2all-2026-10-06 + well0nez/afterglow-web@acf25a8 + ArabPixel/WebKitty@8c8ee71 + azmoe/1404hen-fix@7814c4c">
-  <title>World PlayStation | PS4 Host + 14.05 داخلي وروابط Hazzaz</title>
-  <meta name="description" content="واجهة World PlayStation لتشغيل GoldHEN على إصدارات PS4 المدعومة حتى 14.04، مع مسار داخلي لإصدار 14.05 وروابط وتصميمات Hazzaz بالأسود والأحمر.">
+  <title>World PlayStation | PS4 Host + 14.05 داخلي وروابط World PlayStation</title>
+  <meta name="description" content="واجهة World PlayStation لتشغيل GoldHEN على إصدارات PS4 المدعومة حتى 14.04، مع مسار داخلي لإصدار 14.05 وروابط وتصميمات World PlayStation بالأسود والأحمر.">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%2308090c'/%3E%3Cpath d='M16 14v36M48 14v36M16 32h32' stroke='%230070D1' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E">
   <style>
     * { box-sizing: border-box; }
@@ -83,7 +83,7 @@
     .store-details-link:focus { outline: 2px solid currentColor; outline-offset: 2px; }
   </style>
 
-  <style data-hazzaz-brand-links>
+  <style data-worldps4-brand-links>
     .hz-updates { margin: 28px 0 0; padding: 22px; border: 1px solid rgba(0,112,209,.22); border-radius: 22px; background: linear-gradient(145deg, rgba(19,10,14,.98), rgba(9,10,14,.98)); box-shadow: 0 16px 44px rgba(0,0,0,.24); }
     .hz-section-head { display:flex; align-items:flex-end; justify-content:space-between; gap:18px; margin-bottom:16px; }
     .hz-section-head h2 { margin:4px 0 0; font-size:clamp(1.35rem,3vw,2rem); letter-spacing:-.03em; }
@@ -126,9 +126,9 @@
 </head>
 <body>
 <div class="shell">
-  <div class="ambient-copy" aria-hidden="true"><strong>HAZZAZ STORE</strong><span>الثقة • الأمانة</span></div>
+  <div class="ambient-copy" aria-hidden="true"><strong>WORLD PLAYSTATION</strong><span>الثقة • الأمانة</span></div>
   <header>
-    <a class="brand" href="./" aria-label="World PlayStation home"><img class="brand-logo" src="./worldps-logo-red.jpg" alt="شعار World PlayStation"><span class="brand-copy"><strong><span>HAZZAZ</span> STORE</strong><small>الثقة • الأمانة</small></span></a>
+    <a class="brand" href="./" aria-label="World PlayStation home"><img class="brand-logo" src="./worldps-logo-red.jpg" alt="شعار World PlayStation"><span class="brand-copy"><strong><span>WORLDPS</span> STORE</strong><small>الثقة • الأمانة</small></span></a>
     <div class="top-meta"><span class="live-dot" aria-hidden="true"></span><span class="version-chip">PS4 • 7.00–14.05</span></div>
   </header>
   <main>
@@ -138,28 +138,28 @@
       </div>
       <div class="module">
         <div class="module-label"><span>SUPPORTED FIRMWARE</span><b>AUTO</b></div>
-        <div class="firmwares" aria-label="الإصدارات المدعومة"><span>7.00–8.52</span><span>9.00–9.60</span><span>10.00–11.02</span><span>11.50–12.02</span><span>12.50–13.00</span><span>13.02–13.52</span><span class="new-fw">14.00 / 14.02 • Afterglow / WebKitty</span><span class="new-fw">14.04 • GoldHEN v2.4b19 • 8 Steps</span><span class="new-fw">14.05 • GoldHEN v2.4b19.3 • Hazzaz Internal</span></div>
+        <div class="firmwares" aria-label="الإصدارات المدعومة"><span>7.00–8.52</span><span>9.00–9.60</span><span>10.00–11.02</span><span>11.50–12.02</span><span>12.50–13.00</span><span>13.02–13.52</span><span class="new-fw">14.00 / 14.02 • Afterglow / WebKitty</span><span class="new-fw">14.04 • GoldHEN v2.4b19 • 8 Steps</span><span class="new-fw">14.05 • GoldHEN v2.4b19.3 • World PlayStation Internal</span></div>
         <div class="status-card" aria-live="polite"><div id="msgs">جارٍ التحقق من إصدار النظام...</div><div id="det"></div><div id="cache">جارٍ فحص ملفات التشغيل...</div><div id="state"></div><pre id="out"></pre></div>
         <div class="run" id="run" role="status"><span id="run-label">التشغيل التلقائي</span><span class="run-icon" aria-hidden="true">↻</span></div>
         <button class="run" id="retry" type="button" hidden>إعادة المحاولة</button>
-        <p class="hint">سيُكتشف الإصدار تلقائيًا. في 14.04 اختر موديل جهازك ثم شغّل GoldHEN مرة واحدة؛ في 14.05 ستفتح صفحة Hazzaz الداخلية. أبقِ الإنترنت متصلًا في أول زيارة.</p>
+        <p class="hint">سيُكتشف الإصدار تلقائيًا. في 14.04 اختر موديل جهازك ثم شغّل GoldHEN مرة واحدة؛ في 14.05 ستفتح صفحة World PlayStation الداخلية. أبقِ الإنترنت متصلًا في أول زيارة.</p>
         <a class="contact" href="tel:+218917777697" aria-label="اتصل بمتجر World PlayStation على الرقم 0927777127"><bdi dir="ltr">0927777127</bdi></a>
       </div>
     </section>
 
     <section class="hz-updates" id="hz-links" aria-labelledby="hz-links-title">
       <div class="hz-section-head">
-        <div><span class="hz-kicker">Hazzaz Network</span><h2 id="hz-links-title">الروابط الجديدة</h2></div>
-        <p>مداخل مختارة ومباشرة لأحدث صفحات PS4. مسار 14.05 يعمل الآن من ملفات Hazzaz الداخلية، والروابط الأخرى بدائل أو مصادر تفتح في تبويب جديد.</p>
+        <div><span class="hz-kicker">World PlayStation Network</span><h2 id="hz-links-title">الروابط الجديدة</h2></div>
+        <p>مداخل مختارة ومباشرة لأحدث صفحات PS4. مسار 14.05 يعمل الآن من ملفات World PlayStation الداخلية، والروابط الأخرى بدائل أو مصادر تفتح في تبويب جديد.</p>
       </div>
       <div class="hz-link-grid">
         <a class="hz-link-card hz-link-card--primary" href="./" aria-label="فتح World PlayStation">
           <span class="hz-link-index">01</span><span><strong>World PlayStation</strong><small>الموقع الرئيسي ومسار التشغيل المتعدد</small></span><span class="hz-link-pill">MAIN</span>
         </a>
-        <a class="hz-link-card hz-link-card--primary" data-hazzaz-1405-internal href="./1405/index.html" aria-label="فتح Hazzaz PS4 14.05 الداخلي">
-          <span class="hz-link-index">02</span><span><strong>Hazzaz 14.05 Internal</strong><small>مسار 14.05 المدمج داخل ملفات Hazzaz</small></span><span class="hz-link-pill">INTERNAL</span>
+        <a class="hz-link-card hz-link-card--primary" data-worldps4-1405-internal href="./1405/index.html" aria-label="فتح World PlayStation PS4 14.05 الداخلي">
+          <span class="hz-link-index">02</span><span><strong>World PlayStation 14.05 Internal</strong><small>مسار 14.05 المدمج داخل ملفات World PlayStation</small></span><span class="hz-link-pill">INTERNAL</span>
         </a>
-        <a class="hz-link-card" href="https://x-f1reball-x.github.io/ps4-jb/" target="_blank" rel="noopener noreferrer" data-hazzaz-1405-route aria-label="فتح X-F1REBALL PS4 host">
+        <a class="hz-link-card" href="https://x-f1reball-x.github.io/ps4-jb/" target="_blank" rel="noopener noreferrer" data-worldps4-1405-route aria-label="فتح X-F1REBALL PS4 host">
           <span class="hz-link-index">02</span><span><strong>X-F1REBALL Source</strong><small>المصدر الخارجي والبديل لإصدارات 9.00–14.05</small></span><span class="hz-link-pill">SOURCE</span>
         </a>
         <a class="hz-link-card" href="https://b33goldhen.github.io/b33goldhen/1405/index.html?v=128" target="_blank" rel="noopener noreferrer" aria-label="فتح B33 GoldHEN 14.05">
@@ -178,23 +178,23 @@
     </section>
     <section class="hz-updates hz-designs" id="hz-designs" aria-labelledby="hz-designs-title">
       <div class="hz-section-head">
-        <div><span class="hz-kicker">Hazzaz Identity</span><h2 id="hz-designs-title">تصميمات Hazzaz الجديدة</h2></div>
+        <div><span class="hz-kicker">World PlayStation Identity</span><h2 id="hz-designs-title">تصميمات World PlayStation الجديدة</h2></div>
         <p>هوية موحّدة بالأسود والأحمر: شعار واضح، بطاقات تشغيل مختصرة، وتفريق بصري بين الموقع الرئيسي والروابط البديلة.</p>
       </div>
       <div class="hz-design-grid">
         <article class="hz-design-card hz-design-card--hero">
           <div class="hz-design-top"><span>01 / BRAND</span><span>CRIMSON EDITION</span></div>
-          <div class="hz-design-lockup"><span class="hz-mark">H</span><div><strong>HAZZAZ</strong><small>STORE / PS4 HOST</small></div></div>
+          <div class="hz-design-lockup"><span class="hz-mark">H</span><div><strong>WORLDPS</strong><small>STORE / PS4 HOST</small></div></div>
           <p>الواجهة الأساسية الجديدة للموقع مع حضور أقوى للشعار الأحمر.</p>
         </article>
         <article class="hz-design-card hz-design-card--dark">
           <div class="hz-design-top"><span>02 / AUTOLOADER</span><span>READY</span></div>
-          <div class="hz-design-lockup"><span class="hz-mark">H</span><div><strong>Hazzaz</strong><small>AUTOLOADER</small></div></div>
-          <p>بطاقة Autoloader بلمسة حمراء واضحة للاستخدام داخل صفحات Hazzaz.</p>
+          <div class="hz-design-lockup"><span class="hz-mark">H</span><div><strong>World PlayStation</strong><small>AUTOLOADER</small></div></div>
+          <p>بطاقة Autoloader بلمسة حمراء واضحة للاستخدام داخل صفحات World PlayStation.</p>
         </article>
         <article class="hz-design-card hz-design-card--outline">
           <div class="hz-design-top"><span>03 / PAYLOAD</span><span>VISUAL</span></div>
-          <div class="hz-design-lockup"><span class="hz-mark">H</span><div><strong>Hazzaz</strong><small>PAYLOAD MANAGER</small></div></div>
+          <div class="hz-design-lockup"><span class="hz-mark">H</span><div><strong>World PlayStation</strong><small>PAYLOAD MANAGER</small></div></div>
           <p>هوية Payload Manager متناسقة مع ألوان المتجر والصفحة الرئيسية.</p>
         </article>
       </div>
